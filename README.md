@@ -10,11 +10,41 @@ public sealed class KareemElawamy : FullStackDeveloper
     public string[] Backend    => ["C#", "ASP.NET Core", "EF Core", "SQL Server", "SignalR"];
     public string[] Frontend   => ["Angular", "TypeScript", "RxJS", "Tailwind CSS"];
     public string[] Patterns   => ["Clean Architecture", "CQRS / MediatR", "Multi-tenant RBAC"];
-    public string[] RealTime   => ["SignalR", "WebRTC", "Jitsi"];
+    public string[] RealTime   => ["SignalR", "WebRTC", "LiveKit", "Jitsi"];
+
+    public string[] WorksWith  => ["Cocorra", "Neurix", "Auth-Edu", "Dev-Hub BUA"];
 
     public string CurrentlyBuilding => "Root2Route — agri-tech B2B platform";
 }
 ```
+
+## 💼 Where I Work
+
+<table>
+  <tr>
+    <td align="center" width="25%" valign="top">
+      <a href="https://github.com/cocorra"><img src="https://avatars.githubusercontent.com/u/289503143?v=4" width="72" /></a>
+      <h4><a href="https://github.com/cocorra">Cocorra</a></h4>
+      <sub>Backend for a voice-first social app — live audio rooms, chat, moderation and push notifications.</sub>
+      <br/><br/>
+      <code>.NET 10</code> <code>SignalR</code> <code>LiveKit</code>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://github.com/Neurix-org"><img src="https://avatars.githubusercontent.com/u/282329498?v=4" width="72" /></a>
+      <h4><a href="https://github.com/Neurix-org">Neurix</a></h4>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://github.com/Auth-Edu"><img src="https://avatars.githubusercontent.com/u/359550014?v=4" width="72" /></a>
+      <h4><a href="https://github.com/Auth-Edu">Auth-Edu</a></h4>
+      <sub>Learning management system for students and instructors.</sub>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <a href="https://github.com/Dev-Hub-BUA"><img src="https://avatars.githubusercontent.com/u/307568624?v=4" width="72" /></a>
+      <h4><a href="https://github.com/Dev-Hub-BUA">Dev-Hub BUA</a></h4>
+      <sub>Internal systems for CIRA Education &amp; Badr University, including the CIRA assets management dashboard.</sub>
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ Technologies
 
@@ -27,13 +57,14 @@ public sealed class KareemElawamy : FullStackDeveloper
 </p>
 
 <p align="center"><b>Tools & Services</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,postman,firebase&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,postman,docker,firebase&theme=dark" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
   <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/SignalR-0078D4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/LiveKit-1F1F1F?style=for-the-badge&logo=livekit&logoColor=white" />
   <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" />
   <img src="https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white" />
   <img src="https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white" />
