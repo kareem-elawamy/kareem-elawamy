@@ -1,11 +1,11 @@
-<img src="assets/header.svg" width="100%" alt="Kareem Elawamy — Full-Stack Developer" />
+<img src="assets/header.svg" width="100%" alt="Kareem Elawamy — Software Engineer" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=Building+real-time+web+apps+with+SignalR;Clean+Architecture+%2B+CQRS+on+ASP.NET+Core;Angular+Signals+on+the+frontend;Currently+shipping+Root2Route+%F0%9F%8C%B1" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=Software+Engineer+%C2%B7+.NET+%26+Angular;Building+real-time+systems+with+SignalR;Clean+Architecture+%2B+CQRS+on+ASP.NET+Core;Angular+Signals+on+the+frontend;Currently+shipping+Root2Route+%F0%9F%8C%B1" alt="Typing intro" />
 </p>
 
 ```csharp
-public sealed class KareemElawamy : FullStackDeveloper
+public sealed class KareemElawamy : SoftwareEngineer
 {
     public string[] Backend    => ["C#", "ASP.NET Core", "EF Core", "SQL Server", "SignalR"];
     public string[] Frontend   => ["Angular", "TypeScript", "RxJS", "Tailwind CSS"];

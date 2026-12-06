@@ -7,5 +7,5 @@
   </defs>
   <path fill="url(#g)" d="M0 0H900V150C780 190 660 120 520 140C380 160 300 200 160 175C90 162 40 150 0 155Z"/>
   <text x="450" y="78" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#c0caf5">Kareem Elawamy</text>
-  <text x="450" y="114" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#c0caf5" opacity="0.85">Full-Stack Developer · .NET &amp; Angular</text>
+  <text x="450" y="114" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#c0caf5" opacity="0.85">Software Engineer · .NET &amp; Angular</text>
 </svg>
