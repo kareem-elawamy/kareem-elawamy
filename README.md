@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Kareem%20Elawamy&fontSize=44&fontColor=c0caf5&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20.NET%20%26%20Angular&descAlignY=58&descSize=16" width="100%" />
+<img src="assets/header.svg" width="100%" alt="Kareem Elawamy — Full-Stack Developer" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=Building+real-time+web+apps+with+SignalR;Clean+Architecture+%2B+CQRS+on+ASP.NET+Core;Angular+Signals+on+the+frontend;Currently+shipping+Root2Route+%F0%9F%8C%B1" alt="Typing intro" />
@@ -115,4 +115,4 @@ public sealed class KareemElawamy : FullStackDeveloper
   <img src="https://streak-stats.demolab.com?user=kareem-elawamy&theme=tokyonight&hide_border=true" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=100&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" />
